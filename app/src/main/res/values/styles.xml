@@ -1,0 +1,22 @@
+<resources>
+    <style name="AppTheme.Standard" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="android:textColorPrimary">@color/standard_text</item>
+        <item name="colorPrimary">@color/standard_accent</item>
+        <item name="colorAccent">@color/standard_accent</item>
+    </style>
+
+    <style name="AppTheme.HighContrast" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/hc_bg</item>
+        <item name="android:textColorPrimary">@color/hc_text</item>
+        <item name="colorPrimary">@color/hc_accent</item>
+        <item name="colorAccent">@color/hc_accent</item>
+    </style>
+
+    <style name="AppTheme.ColorBlind" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="android:textColorPrimary">@color/cb_text</item>
+        <item name="colorPrimary">@color/cb_accent</item>
+        <item name="colorAccent">@color/cb_accent</item>
+    </style>
+</resources>

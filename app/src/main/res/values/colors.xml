@@ -1,0 +1,13 @@
+<resources>
+    <color name="standard_bg">#FFFFFF</color>
+    <color name="standard_text">#1A1A1A</color>
+    <color name="standard_accent">#4F46E5</color>
+
+    <color name="hc_bg">#000000</color>
+    <color name="hc_text">#FFFFFF</color>
+    <color name="hc_accent">#FACC15</color>
+
+    <color name="cb_bg">#FFFFFF</color>
+    <color name="cb_text">#1A1A1A</color>
+    <color name="cb_accent">#0072B2</color>
+</resources>
